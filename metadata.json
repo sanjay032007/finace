@@ -1,0 +1,6 @@
+{
+  "name": "Centurion 100-Day Daily Finance Sheet",
+  "description": "100-day daily finance spreadsheet tracker with dynamic monthly day columns (1-30/31), automatic start/end date calculation, daily payment ledger, remaining balance, missed payment due dates per borrower, and two-way Google Sheets sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
